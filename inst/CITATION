@@ -1,0 +1,15 @@
+bibentry(
+  bibtype = "Article",
+  title   = "{drclust}: An {R} Package for Simultaneous Clustering and Dimensionality Reduction",
+  author  = c(person("Ionel", "Prunila"), person("Maurizio", "Vichi")),
+  journal = "The R Journal",
+  year    = "2025",
+  volume  = "17",
+  number  = "4",
+  pages   = "104--133",
+  doi     = "10.32614/RJ-2025-046",
+  textVersion = paste(
+    "Prunila I., Vichi M. (2025).",
+    "drclust: An R Package for Simultaneous Clustering and Dimensionality Reduction.",
+    "The R Journal, 17(4), 104-133. doi:10.32614/RJ-2025-046")
+)
